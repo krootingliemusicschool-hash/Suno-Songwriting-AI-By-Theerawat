@@ -1,0 +1,5 @@
+{
+  "name": "Suno Songwriting AI Assistant",
+  "description": "An AI-powered assistant to help users write hit songs by guiding them through creative thinking steps used by professional songwriters, from idea generation to a final prompt for Suno AI.",
+  "requestFramePermissions": []
+}
